@@ -17,7 +17,7 @@ Bu ro'yxat Koreyada yashovchi chet elliklar uchun [Seoulstart](https://seoulstar
 
 ## Mavzu bo'yicha
 
-To'liq ro'yxat [inglizcha README](README.md)da mavzular bo'yicha tartiblangan: dastlabki 90 kun, vizalar, uy-joy, pul va soliqlar, sog'liq va sug'urta, oila, ish, koreys tili va KIIP, madaniyat, uy hayvonlari, hamjamiyat va ilovalar, Koreyani tark etish.
+To'liq ro'yxat [inglizcha README](README.md)da mavzular bo'yicha tartiblangan: dastlabki 90 kun, vizalar, uy-joy, pul va soliqlar, sog'liq va sug'urta, favqulodda holatlar va xavfsizlik, oila, ish, transport, koreys tili va KIIP, madaniyat, oziq-ovqat va xarid, uy hayvonlari, hamjamiyat va ilovalar, Koreyani tark etish.
 
 ## Hissa qo'shish
 

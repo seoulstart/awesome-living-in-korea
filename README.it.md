@@ -17,7 +17,7 @@ Lista curata e mantenuta da [Seoulstart](https://seoulstart.com/?utm_source=gith
 
 ## Per argomento
 
-La lista completa è organizzata per argomento nel [README in inglese](README.md): primi 90 giorni, visti, casa, soldi e tasse, sanità e assicurazione, famiglia, lavoro, coreano e KIIP, cultura, animali, comunità e app, e lasciare la Corea.
+La lista completa è organizzata per argomento nel [README in inglese](README.md): primi 90 giorni, visti, casa, soldi e tasse, sanità e assicurazione, emergenze e sicurezza, famiglia, lavoro, trasporti, coreano e KIIP, cultura, cibo e spesa, animali, comunità e app, e lasciare la Corea.
 
 ## Contribuire
 

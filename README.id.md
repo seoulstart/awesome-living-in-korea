@@ -17,7 +17,7 @@ Daftar ini dikurasi dan dikelola oleh [Seoulstart](https://seoulstart.com/?utm_s
 
 ## Berdasarkan topik
 
-Daftar lengkap dikelompokkan per topik di [README bahasa Inggris](README.md): 90 hari pertama, visa, tempat tinggal, uang dan pajak, kesehatan dan asuransi, keluarga, kerja, bahasa Korea dan KIIP, budaya, hewan peliharaan, komunitas dan aplikasi, dan meninggalkan Korea.
+Daftar lengkap dikelompokkan per topik di [README bahasa Inggris](README.md): 90 hari pertama, visa, tempat tinggal, uang dan pajak, kesehatan dan asuransi, keadaan darurat dan keselamatan, keluarga, kerja, transportasi, bahasa Korea dan KIIP, budaya, makanan dan belanja bahan makanan, hewan peliharaan, komunitas dan aplikasi, dan meninggalkan Korea.
 
 ## Berkontribusi
 

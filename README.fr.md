@@ -17,7 +17,7 @@ Liste sélectionnée et maintenue par [Seoulstart](https://seoulstart.com/?utm_s
 
 ## Par thème
 
-La liste complète est classée par thème dans le [README en anglais](README.md) : 90 premiers jours, visas, logement, argent et impôts, santé et assurance, famille, travail, coréen et KIIP, culture, animaux, communauté et applis, et quitter la Corée.
+La liste complète est classée par thème dans le [README en anglais](README.md) : 90 premiers jours, visas, logement, argent et impôts, santé et assurance, urgences et sécurité, famille, travail, transports, coréen et KIIP, culture, alimentation et courses, animaux, communauté et applis, et quitter la Corée.
 
 ## Contribuer
 

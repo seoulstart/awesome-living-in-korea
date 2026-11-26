@@ -17,7 +17,7 @@ Kuratierte Liste, gepflegt von [Seoulstart](https://seoulstart.com/?utm_source=g
 
 ## Nach Themen
 
-Die vollständige Liste ist im [englischen README](README.md) nach Themen geordnet: erste 90 Tage, Visa, Wohnen, Geld und Steuern, Gesundheit und Versicherung, Familie, Arbeit, Koreanisch und KIIP, Kultur, Haustiere, Community und Apps, und Korea verlassen.
+Die vollständige Liste ist im [englischen README](README.md) nach Themen geordnet: erste 90 Tage, Visa, Wohnen, Geld und Steuern, Gesundheit und Versicherung, Notfälle und Sicherheit, Familie, Arbeit, Verkehr, Koreanisch und KIIP, Kultur, Essen und Einkaufen, Haustiere, Community und Apps, und Korea verlassen.
 
 ## Mitmachen
 

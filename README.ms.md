@@ -17,7 +17,7 @@ Senarai pilihan yang diselenggara oleh [Seoulstart](https://seoulstart.com/?utm_
 
 ## Mengikut topik
 
-Senarai penuh disusun mengikut topik dalam [README bahasa Inggeris](README.md): 90 hari pertama, visa, tempat tinggal, wang dan cukai, kesihatan dan insurans, keluarga, kerja, bahasa Korea dan KIIP, budaya, haiwan peliharaan, komuniti dan aplikasi, dan meninggalkan Korea.
+Senarai penuh disusun mengikut topik dalam [README bahasa Inggeris](README.md): 90 hari pertama, visa, tempat tinggal, wang dan cukai, kesihatan dan insurans, kecemasan dan keselamatan, keluarga, kerja, pengangkutan, bahasa Korea dan KIIP, budaya, makanan dan barangan runcit, haiwan peliharaan, komuniti dan aplikasi, dan meninggalkan Korea.
 
 ## Menyumbang
 

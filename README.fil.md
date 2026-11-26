@@ -20,7 +20,7 @@ Curated list na ina-update ng [Seoulstart](https://seoulstart.com/?utm_source=gi
 
 Naka-organize by topic ang full curated list sa [English README](README.md):
 
-- First 90 Days / Visa / Housing / Money, Investing, at Taxes / Healthcare / Family / Work / Korean Language at KIIP / Culture / Pets / Communities at Everyday Apps / Leaving Korea
+- First 90 Days / Visa / Housing / Money, Investing, at Taxes / Healthcare / Emergencies at Safety / Family / Work / Transportation / Korean Language at KIIP / Culture / Food at Groceries / Pets / Communities at Everyday Apps / Leaving Korea
 
 Para sa full Seoulstart guide library, gamitin muna ang [English site](https://seoulstart.com/?utm_source=github&utm_medium=referral&utm_campaign=awesome-living-in-korea&utm_content=fil) o ang live editions sa Korean, Vietnamese, Russian, at Chinese.
 
