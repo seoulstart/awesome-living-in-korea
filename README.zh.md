@@ -35,7 +35,7 @@
 - [1345 出入境外国人综合咨询中心](https://www.immigration.go.kr/immigration_eng/1862/subview.do) - 用约 20 种语言提供签证、外国人登录证和居留方面的电话咨询。在韩国拨打 1345。
 - [仁川国际机场](https://www.airport.kr/ap_en/index.do) - 机场官网：到达、入境、前往首尔的交通和失物招领。
 - [道路名地址查询（도로명주소）](https://www.juso.go.kr/openEngPage.do) - 行政安全部的官方工具，可以把韩文地址转换成英文格式，并查到邮编。
-- [首尔全球中心](https://global.seoul.go.kr/web/main.do?lang=en) - 位于首尔市中心，提供免费的多语种定居帮助和咨询窗口。
+- [首尔全球中心（My Seoul Plus）](https://global.seoul.go.kr/hmpg/main/main.do?lang=zh) - 位于首尔市中心，提供免费的多语种定居帮助和咨询窗口。
 - [Seoulstart 目录](https://seoulstart.com/zh/directory?utm_source=github&utm_medium=referral&utm_campaign=awesome-living-in-korea&utm_content=zh) - 经过核实的精选服务目录：会说英语的医生、律师、语言学校、兽医、清真食品和政府支援中心。
 - [外国人登录证办理指南](https://seoulstart.com/zh/guides/arc-registration-guide?utm_source=github&utm_medium=referral&utm_campaign=awesome-living-in-korea&utm_content=zh) - 90 天期限、所需材料，以及在出入境办公室办理的全过程。
 - [抵韩清单](https://seoulstart.com/zh/tools/arrival-checklist?utm_source=github&utm_medium=referral&utm_campaign=awesome-living-in-korea&utm_content=zh) - 外国人登录证、银行账户、健康保险、水电煤，以及头几周的其他事项，整理成一份清单。
@@ -70,7 +70,7 @@
 
 - [国税厅（NTS，英文版）](https://www.nts.go.kr/english/main.do) - 面向居民和非居民的所得税指南。英文咨询电话 1588-0560，按 7。
 - [Hometax](https://www.hometax.go.kr/) - 网上报税和年末结算（연말정산）。以韩文为主。
-- [国民年金公团（NPS）](https://www.nps.or.kr/jsppage/english/scheme/scheme_04.jsp) - 养老金缴纳，以及外国劳动者离境时的一次性返还。
+- [国民年金公团（NPS）](https://www.nps.or.kr/eng/ntnlpnsplan/frgnrlpsmrfnd/getOHAI0015M0.do) - 养老金缴纳，以及外国劳动者离境时的一次性返还。
 - [韩国交易所（KRX）](https://global.krx.co.kr/main/main.jsp) - KOSPI 和 KOSDAQ 的官方运营机构：上市公司、指数和交易规则。
 - [金融监督院（FSS）](https://www.fss.or.kr/eng/main/main.do) - 针对银行、证券公司、保险公司和汇款公司的金融消费者保护。投诉电话 1332。
 
@@ -118,7 +118,7 @@
 
 ## 家庭生活
 
-- [Danuri（다누리）/ Live in Korea](https://www.liveinkorea.kr/portal/USA/main/main.do) - 多文化家庭门户，以及支持 13 种语言的 1577-1366 热线。
+- [Danuri（다누리）/ Live in Korea](https://www.liveinkorea.kr/USA/index.do) - 多文化家庭门户，以及支持 13 种语言的 1577-1366 热线。
 - [性别平等家庭部](https://www.mogef.go.kr/eng/pc/eng_pc_f006.do) - 介绍各地多文化家庭支援中心和健康家庭支援中心提供的服务。
 - [健康家庭支援中心（Familynet）](https://www.familynet.or.kr/) - 社区中心：韩语课、育儿和家庭咨询。以韩文为主。
 - [福祉路：儿童津贴（英文）](https://www.bokjiro.go.kr/nwel/html/world/en/WII00000496.html) - 官方的申请条件和申请方法，包括韩国籍儿童的外国籍父母。
@@ -133,7 +133,7 @@
 - [雇佣24（고용24）](https://www.work24.go.kr) - 政府求职、雇佣保险和职业培训。以韩文为主。
 - [雇佣劳动部](https://www.moel.go.kr/english/) - 劳动权益网站。1350 热线受理拖欠工资和违反合同的问题。
 - [外国劳动者支援中心](https://www.gov.kr/portal/foreigner/en/m020402) - 提供翻译的线下劳动者支援中心目录。
-- [外国劳动者咨询中心（1577-0071）](https://hrdwork.hrdkorea.or.kr/ENG/4/3) - 面向外国劳动者和雇主的政府咨询热线，免费提供 17 种语言的翻译。拨打 1577-0071，再选择语言。
+- [外国劳动者咨询中心（1577-0071）](https://www.hrdkorea.or.kr/ENG/4/3) - 面向外国劳动者和雇主的政府咨询热线，免费提供 17 种语言的翻译。拨打 1577-0071，再选择语言。
 - [外国人村庄律师（1345）](https://www.immigration.go.kr/immigration_eng/1858/subview.do) - 免费三方通话，把任何外国人（包括无合法身份的人）和有执照的韩国律师连起来。
 - [韩国家庭福祉法律咨询中心](https://www.lawhome.or.kr/en) - 免费家庭法咨询，每周一晚上有英语场。
 - [劳动福祉公团（COMWEL）](https://www.comwel.or.kr/eng/index.jsp) - 官方工伤保险：工伤索赔和医疗。
@@ -148,7 +148,7 @@
 
 全国铁路：
 
-- [Korail](https://www.letskorail.com/) - 全国 KTX、ITX、新村号和无穷花号列车的官方订票网站。
+- [Korail](https://www.korail.com/) - 全国 KTX、ITX、新村号和无穷花号列车的官方订票网站。
 - [SRT](https://etk.srail.kr/) - 从水西站开往全国主要城市的高铁。
 
 大巴：
@@ -189,7 +189,7 @@
 - [韩国年龄制度](https://seoulstart.com/zh/guides/korean-age-system?utm_source=github&utm_medium=referral&utm_campaign=awesome-living-in-korea&utm_content=zh) - 韩国的年龄怎么算，以及 2023 年改了什么。
 - [韩国现代史入门](https://seoulstart.com/zh/guides/modern-korean-history-101?utm_source=github&utm_medium=referral&utm_campaign=awesome-living-in-korea&utm_content=zh) - 你现在生活的韩国，背后有哪些近代历史。
 - [The Korea Herald](https://www.koreaherald.com) - 发行量最大的英文日报。
-- [Korea JoongAng Daily](https://koreajoongangdaily.joins.com) - 全国性大报，社会和文化报道很强。
+- [Korea JoongAng Daily](https://www.koreajoongangdaily.com/) - 全国性大报，社会和文化报道很强。
 - [韩联社（英文版）](https://en.yna.co.kr) - 国家通讯社的英文新闻。
 - [r/korea](https://www.reddit.com/r/korea/) - 规模最大的英文韩国社区。
 - [韩国文化（维基百科）](https://en.wikipedia.org/wiki/Culture_of_South_Korea) - 有出处的百科概述，链接到原始资料。
@@ -202,7 +202,7 @@
 
 ## 宠物
 
-- [农林畜产检疫本部（APQA）](https://www.qia.go.kr/english/html/Animal_livestock/02AnimalLivestock_007-8.jsp) - 官方的猫狗入境规定：芯片、狂犬病疫苗和抗体检测。
+- [农林畜产检疫本部（APQA）](https://www.apqa.go.kr/english/html/Animal_livestock/02AnimalLivestock_007-8.jsp) - 官方的猫狗入境规定：芯片、狂犬病疫苗和抗体检测。
 - [动物保护管理系统](https://www.animal.go.kr/) - 宠物狗强制登记，以及走失或捡到动物的报告。以韩文为主。
 - [带宠物来韩国](https://seoulstart.com/zh/guides/bringing-pet-to-korea?utm_source=github&utm_medium=referral&utm_campaign=awesome-living-in-korea&utm_content=zh) - 一步一步讲清入境时间表和手续。
 - [韩国宠物登记](https://seoulstart.com/zh/guides/pet-registration-korea?utm_source=github&utm_medium=referral&utm_campaign=awesome-living-in-korea&utm_content=zh) - 每个养狗的人都必须办理的法定登记。
@@ -246,7 +246,7 @@
 
 - [政府24（gov.kr）](https://www.gov.kr/portal/main/en) - 约 12,000 项公共服务的总门户。很多证明可以开英文版。
 - [大韩法律救助公团（KLAC）](https://www.klac.or.kr) - 为收入低于一定标准的居民提供免费法律咨询。热线 132。
-- [1372 消费者咨询中心](https://www.1372.go.kr/) - 韩国消费者院的咨询网络，受理退款、合同和商品投诉。拨打 1372。以韩文为主。
+- [1372 消费者咨询中心](https://www.ccn.go.kr/) - 韩国消费者院的咨询网络，受理退款、合同和商品投诉。拨打 1372。以韩文为主。
 - [釜山国际交流财团](https://www.busan.go.kr/eng/forecenter01) - 釜山主要的多语种定居支援中心和呼叫热线，服务东南部地区。
 - [Korea.net 网站目录](https://www.korea.net/Resources/Website-Directory) - 官方整理的政府和公共服务网站索引。
 

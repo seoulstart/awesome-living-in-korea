@@ -35,7 +35,7 @@
 - [1345 外国人総合案内センター](https://www.immigration.go.kr/immigration_eng/1862/subview.do) - ビザ、外国人登録証、滞在について、約20言語で電話相談できます。韓国国内から1345にかけます。
 - [仁川国際空港](https://www.airport.kr/ap_en/index.do) - 空港の公式サイトです。到着、入国審査、ソウルへのアクセス、遺失物の案内があります。
 - [道路名住所検索（도로명주소）](https://www.juso.go.kr/openEngPage.do) - 行政安全部の公式ツールです。韓国の住所を英語表記に変換し、郵便番号も調べられます。
-- [ソウルグローバルセンター](https://global.seoul.go.kr/web/main.do?lang=en) - ソウル中心部にある、多言語の定着支援と相談窓口です。無料で利用できます。
+- [ソウルグローバルセンター（My Seoul Plus）](https://global.seoul.go.kr/hmpg/main/main.do?lang=en) - ソウル中心部にある、多言語の定着支援と相談窓口です。無料で利用できます。
 - [Seoulstart ディレクトリ](https://seoulstart.com/ja/directory?utm_source=github&utm_medium=referral&utm_campaign=awesome-living-in-korea&utm_content=ja) - 英語対応のサービスを確認済みでまとめたディレクトリです。医師、弁護士、語学学校、獣医、ハラール食品、政府の支援センターを探せます。
 - [外国人登録証の申請ガイド](https://seoulstart.com/ja/guides/arc-registration-guide?utm_source=github&utm_medium=referral&utm_campaign=awesome-living-in-korea&utm_content=ja) - 90日の期限、必要書類、出入国管理事務所での手順を解説しています。
 - [韓国到着チェックリスト](https://seoulstart.com/ja/tools/arrival-checklist?utm_source=github&utm_medium=referral&utm_campaign=awesome-living-in-korea&utm_content=ja) - 外国人登録証、銀行口座、国民健康保険、公共料金など、最初の数週間にやることをチェックリストにしました。
@@ -70,7 +70,7 @@
 
 - [国税庁（NTS、英語）](https://www.nts.go.kr/english/main.do) - 居住者と非居住者向けの所得税ガイドです。英語ヘルプラインは1588-0560、7番を押します。
 - [ホームタックス（홈택스）](https://www.hometax.go.kr/) - オンラインの税務申告と年末調整（연말정산）のサイトです。主に韓国語です。
-- [国民年金公団（NPS）](https://www.nps.or.kr/jsppage/english/scheme/scheme_04.jsp) - 年金保険料と、帰国する外国人労働者向けの一時金の払い戻しについて案内しています。
+- [国民年金公団（NPS）](https://www.nps.or.kr/eng/ntnlpnsplan/frgnrlpsmrfnd/getOHAI0015M0.do) - 年金保険料と、帰国する外国人労働者向けの一時金の払い戻しについて案内しています。
 - [韓国取引所（KRX）](https://global.krx.co.kr/main/main.jsp) - KOSPIとKOSDAQを運営する公式の市場運営者です。上場銘柄、指数、売買ルールを掲載しています。
 - [金融監督院（FSS）](https://www.fss.or.kr/eng/main/main.do) - 銀行、証券会社、保険会社、送金業者に関する金融消費者保護の機関です。相談窓口は1332です。
 
@@ -118,7 +118,7 @@
 
 ## 家族の暮らし
 
-- [ダヌリ（다누리）/ Live in Korea](https://www.liveinkorea.kr/portal/USA/main/main.do) - 多文化家族のポータルです。1577-1366のヘルプラインは13言語に対応しています。
+- [ダヌリ（다누리）/ Live in Korea](https://www.liveinkorea.kr/USA/index.do) - 多文化家族のポータルです。1577-1366のヘルプラインは13言語に対応しています。
 - [女性家族部](https://www.mogef.go.kr/eng/pc/eng_pc_f006.do) - 地域の多文化家族支援センターと健康家庭支援センターのサービスを紹介しています。
 - [健康家庭支援センター（Familynet）](https://www.familynet.or.kr/) - 地域のセンターで、韓国語教室、子育て、家族相談を提供しています。ほぼ韓国語です。
 - [福祉路（복지로）：児童手当（英語）](https://www.bokjiro.go.kr/nwel/html/world/en/WII00000496.html) - 児童手当（아동수당）の公式の資格条件と申請方法です。韓国籍の子どもを持つ外国人の親も対象に含まれます。
@@ -133,7 +133,7 @@
 - [雇用24（고용24）](https://www.work24.go.kr) - 政府の求人検索、雇用保険、職業訓練のサイトです。主に韓国語です。
 - [雇用労働部](https://www.moel.go.kr/english/) - 労働者の権利についてのサイトです。1350ホットラインで賃金未払いや契約違反の相談ができます。
 - [外国人労働者支援センター](https://www.gov.kr/portal/foreigner/en/m020402) - 通訳付きで対面相談できる労働者支援センターの一覧です。
-- [外国人労働者相談センター（1577-0071）](https://hrdwork.hrdkorea.or.kr/ENG/4/3) - 外国人労働者と雇用主向けの政府の相談窓口です。17言語の通訳が無料です。1577-0071にかけて、言語を選びます。
+- [外国人労働者相談センター（1577-0071）](https://www.hrdkorea.or.kr/ENG/4/3) - 外国人労働者と雇用主向けの政府の相談窓口です。17言語の通訳が無料です。1577-0071にかけて、言語を選びます。
 - [外国人のための町の弁護士（1345）](https://www.immigration.go.kr/immigration_eng/1858/subview.do) - 在留資格のない人も含め、どの外国人でも韓国の弁護士と三者通話で無料相談できます。
 - [韓国家庭法律相談所](https://www.lawhome.or.kr/en) - 家族法の無料相談です。毎週月曜日の夜に英語での相談があります。
 - [勤労福祉公団（COMWEL）](https://www.comwel.or.kr/eng/index.jsp) - 公式の労災保険の機関です。仕事中のけがの請求と治療を扱っています。
@@ -148,7 +148,7 @@
 
 全国の鉄道:
 
-- [Korail](https://www.letskorail.com/) - KTX、ITX、セマウル号、ムグンファ号を全国で予約できる公式サイトです。
+- [Korail](https://www.korail.com/) - KTX、ITX、セマウル号、ムグンファ号を全国で予約できる公式サイトです。
 - [SRT](https://etk.srail.kr/) - 水西（スソ）駅から韓国各地の主要都市を結ぶ高速鉄道です。
 
 バス:
@@ -189,7 +189,7 @@
 - [韓国の年齢の数え方](https://seoulstart.com/ja/guides/korean-age-system?utm_source=github&utm_medium=referral&utm_campaign=awesome-living-in-korea&utm_content=ja) - 韓国での年齢のしくみと、2023年の変更点です。
 - [韓国現代史入門](https://seoulstart.com/ja/guides/modern-korean-history-101?utm_source=github&utm_medium=referral&utm_campaign=awesome-living-in-korea&utm_content=ja) - 今暮らしている韓国の背景にある、近い過去の歴史です。
 - [The Korea Herald](https://www.koreaherald.com) - 最大の英字日刊紙です。
-- [Korea JoongAng Daily](https://koreajoongangdaily.joins.com) - 社会・文化の記事に強い全国紙です。
+- [Korea JoongAng Daily](https://www.koreajoongangdaily.com/) - 社会・文化の記事に強い全国紙です。
 - [聯合ニュース（英語）](https://en.yna.co.kr) - 国の通信社の英語版です。
 - [r/korea](https://www.reddit.com/r/korea/) - 英語で最大の韓国コミュニティです。
 - [韓国の文化（Wikipedia）](https://en.wikipedia.org/wiki/Culture_of_South_Korea) - 出典付きの百科事典的な概要で、一次資料へのリンクがあります。
@@ -202,7 +202,7 @@
 
 ## ペット
 
-- [農林畜産検疫本部（APQA）](https://www.qia.go.kr/english/html/Animal_livestock/02AnimalLivestock_007-8.jsp) - 犬と猫を輸入するときの公式ルールです。マイクロチップ、狂犬病ワクチン、抗体価検査について確認できます。
+- [農林畜産検疫本部（APQA）](https://www.apqa.go.kr/english/html/Animal_livestock/02AnimalLivestock_007-8.jsp) - 犬と猫を輸入するときの公式ルールです。マイクロチップ、狂犬病ワクチン、抗体価検査について確認できます。
 - [動物保護管理システム](https://www.animal.go.kr/) - 義務となっている犬の登録と、迷子・保護の届け出ができます。ほぼ韓国語です。
 - [ペットを韓国に連れてくる](https://seoulstart.com/ja/guides/bringing-pet-to-korea?utm_source=github&utm_medium=referral&utm_campaign=awesome-living-in-korea&utm_content=ja) - 輸入のスケジュールと書類を、順を追って解説しています。
 - [韓国でのペット登録](https://seoulstart.com/ja/guides/pet-registration-korea?utm_source=github&utm_medium=referral&utm_campaign=awesome-living-in-korea&utm_content=ja) - 犬を飼う人全員に必要な法律上の登録です。
@@ -246,7 +246,7 @@
 
 - [政府24（gov.kr）](https://www.gov.kr/portal/main/en) - 約1万2,000件の行政サービスをまとめた総合ポータルです。英語で発行できる証明書も多くあります。
 - [大韓法律救助公団（KLAC）](https://www.klac.or.kr) - 所得が基準以下の住民向けの無料法律相談です。ホットラインは132です。
-- [1372 消費者相談センター](https://www.1372.go.kr/) - 韓国消費者院のネットワークで、返金、契約、製品の苦情を受け付けています。1372にかけます。ほぼ韓国語です。
+- [1372 消費者相談センター](https://www.ccn.go.kr/) - 韓国消費者院のネットワークで、返金、契約、製品の苦情を受け付けています。1372にかけます。ほぼ韓国語です。
 - [釜山グローバル都市財団](https://www.busan.go.kr/eng/forecenter01) - 釜山（プサン）の主な多言語定着支援センターで、南東部地域の相談窓口です。
 - [Korea.net ウェブサイト一覧](https://www.korea.net/Resources/Website-Directory) - 政府と公共サービスのサイトを集めた公式の一覧です。
 

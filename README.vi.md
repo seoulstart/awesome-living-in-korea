@@ -33,7 +33,7 @@ Danh sách được [Seoulstart](https://seoulstart.com/vi?utm_source=github&utm
 - [Trung tâm liên lạc xuất nhập cảnh 1345](https://www.immigration.go.kr/immigration_eng/1862/subview.do) - Tư vấn qua điện thoại về visa, thẻ ARC và cư trú bằng khoảng 20 ngôn ngữ. Gọi 1345 khi ở Hàn Quốc.
 - [Sân bay quốc tế Incheon](https://www.airport.kr/ap_en/index.do) - Trang chính thức của sân bay: khu đến, nhập cảnh, phương tiện vào Seoul và đồ thất lạc.
 - [Tra cứu địa chỉ theo tên đường (도로명주소)](https://www.juso.go.kr/openEngPage.do) - Công cụ chính thức của Bộ Nội vụ và An toàn. Công cụ này đổi địa chỉ tiếng Hàn sang tiếng Anh và tìm mã bưu chính.
-- [Trung tâm toàn cầu Seoul (Seoul Global Center)](https://global.seoul.go.kr/web/main.do?lang=en) - Hỗ trợ ổn định cuộc sống miễn phí bằng nhiều ngôn ngữ, có quầy tư vấn ở trung tâm Seoul.
+- [Trung tâm toàn cầu Seoul (Seoul Global Center, My Seoul Plus)](https://global.seoul.go.kr/hmpg/main/main.do?lang=vi) - Hỗ trợ ổn định cuộc sống miễn phí bằng nhiều ngôn ngữ, có quầy tư vấn ở trung tâm Seoul.
 - [Danh bạ Seoulstart](https://seoulstart.com/vi/directory?utm_source=github&utm_medium=referral&utm_campaign=awesome-living-in-korea&utm_content=vi) - Danh bạ đã được tuyển chọn và kiểm tra về các dịch vụ nói tiếng Anh: bác sĩ, luật sư, trường ngôn ngữ, bác sĩ thú y, đồ ăn halal và trung tâm hỗ trợ của chính phủ.
 - [Hướng dẫn đăng ký thẻ ARC](https://seoulstart.com/vi/guides/arc-registration-guide?utm_source=github&utm_medium=referral&utm_campaign=awesome-living-in-korea&utm_content=vi) - Hạn chót 90 ngày, giấy tờ cần có và các bước tại văn phòng xuất nhập cảnh.
 - [Danh sách việc cần làm khi đến Hàn Quốc](https://seoulstart.com/vi/tools/arrival-checklist?utm_source=github&utm_medium=referral&utm_campaign=awesome-living-in-korea&utm_content=vi) - Thẻ ARC, tài khoản ngân hàng, bảo hiểm y tế quốc gia (NHIS), điện nước và các việc khác trong những tuần đầu, dưới dạng danh sách kiểm tra.
@@ -68,7 +68,7 @@ Nguồn chính thức:
 
 - [Tổng cục Thuế quốc gia (NTS, tiếng Anh)](https://www.nts.go.kr/english/main.do) - Hướng dẫn thuế thu nhập cho người cư trú và người không cư trú. Đường dây tiếng Anh 1588-0560, bấm phím 7.
 - [Hometax](https://www.hometax.go.kr/) - Khai thuế trực tuyến và quyết toán thuế cuối năm (연말정산). Chủ yếu bằng tiếng Hàn.
-- [Bảo hiểm hưu trí quốc gia (NPS)](https://www.nps.or.kr/jsppage/english/scheme/scheme_04.jsp) - Đóng tiền hưu trí và nhận lại một lần cho lao động nước ngoài khi rời Hàn Quốc.
+- [Bảo hiểm hưu trí quốc gia (NPS)](https://www.nps.or.kr/eng/ntnlpnsplan/frgnrlpsmrfnd/getOHAI0015M0.do) - Đóng tiền hưu trí và nhận lại một lần cho lao động nước ngoài khi rời Hàn Quốc.
 - [Sở Giao dịch Hàn Quốc (KRX)](https://global.krx.co.kr/main/main.jsp) - Đơn vị vận hành chính thức thị trường KOSPI và KOSDAQ: niêm yết, chỉ số và quy tắc giao dịch.
 - [Cơ quan Giám sát Tài chính (FSS)](https://www.fss.or.kr/eng/main/main.do) - Bảo vệ người tiêu dùng tài chính đối với ngân hàng, công ty chứng khoán, công ty bảo hiểm và công ty chuyển tiền. Đường dây khiếu nại 1332.
 
@@ -116,7 +116,7 @@ Ngân hàng và chuyển tiền (đều là dịch vụ thương mại):
 
 ## Đời sống gia đình
 
-- [Danuri (다누리) / Live in Korea](https://www.liveinkorea.kr/portal/USA/main/main.do) - Cổng thông tin cho gia đình đa văn hóa và đường dây 1577-1366 bằng 13 ngôn ngữ.
+- [Danuri (다누리) / Live in Korea](https://www.liveinkorea.kr/USA/index.do) - Cổng thông tin cho gia đình đa văn hóa và đường dây 1577-1366 bằng 13 ngôn ngữ.
 - [Bộ Bình đẳng giới và Gia đình](https://www.mogef.go.kr/eng/pc/eng_pc_f006.do) - Những gì các Trung tâm hỗ trợ gia đình đa văn hóa và gia đình khỏe mạnh tại địa phương cung cấp.
 - [Trung tâm hỗ trợ gia đình khỏe mạnh (Familynet)](https://www.familynet.or.kr/) - Trung tâm tại khu dân cư: lớp tiếng Hàn, nuôi dạy con và tư vấn gia đình. Phần lớn bằng tiếng Hàn.
 - [Bokjiro: Trợ cấp trẻ em (tiếng Anh)](https://www.bokjiro.go.kr/nwel/html/world/en/WII00000496.html) - Điều kiện chính thức và cách nộp đơn, kể cả cha mẹ người nước ngoài có con mang quốc tịch Hàn Quốc.
@@ -131,7 +131,7 @@ Ngân hàng và chuyển tiền (đều là dịch vụ thương mại):
 - [Work24 (고용24)](https://www.work24.go.kr) - Tìm việc, bảo hiểm việc làm và đào tạo của chính phủ. Chủ yếu bằng tiếng Hàn.
 - [Bộ Việc làm và Lao động](https://www.moel.go.kr/english/) - Trang về quyền lao động. Đường dây 1350 xử lý việc bị nợ lương và vi phạm hợp đồng.
 - [Trung tâm hỗ trợ lao động nước ngoài Hàn Quốc](https://www.gov.kr/portal/foreigner/en/m020402) - Danh bạ các trung tâm hỗ trợ lao động trực tiếp, có phiên dịch.
-- [Trung tâm trợ giúp lao động nước ngoài (1577-0071)](https://hrdwork.hrdkorea.or.kr/ENG/4/3) - Đường dây tư vấn của chính phủ cho lao động nước ngoài và chủ sử dụng lao động, phiên dịch miễn phí bằng 17 ngôn ngữ. Gọi 1577-0071, rồi chọn ngôn ngữ.
+- [Trung tâm trợ giúp lao động nước ngoài (1577-0071)](https://www.hrdkorea.or.kr/ENG/4/3) - Đường dây tư vấn của chính phủ cho lao động nước ngoài và chủ sử dụng lao động, phiên dịch miễn phí bằng 17 ngôn ngữ. Gọi 1577-0071, rồi chọn ngôn ngữ.
 - [Luật sư làng cho người nước ngoài (1345)](https://www.immigration.go.kr/immigration_eng/1858/subview.do) - Cuộc gọi ba bên miễn phí, kết nối mọi người nước ngoài, kể cả người không có giấy tờ, với luật sư Hàn Quốc có giấy phép.
 - [Trung tâm tư vấn pháp lý phúc lợi gia đình Hàn Quốc](https://www.lawhome.or.kr/en) - Tư vấn luật gia đình miễn phí, có buổi tư vấn tiếng Anh vào mỗi tối thứ Hai.
 - [Cơ quan Bồi thường lao động Hàn Quốc (COMWEL)](https://www.comwel.or.kr/eng/index.jsp) - Bảo hiểm tai nạn lao động chính thức: yêu cầu bồi thường chấn thương tại nơi làm việc và chăm sóc y tế.
@@ -146,7 +146,7 @@ Ngân hàng và chuyển tiền (đều là dịch vụ thương mại):
 
 Đường sắt quốc gia:
 
-- [Korail](https://www.letskorail.com/) - Trang đặt vé chính thức cho tàu KTX, ITX, Saemaeul và Mugunghwa trên toàn quốc.
+- [Korail](https://www.korail.com/) - Trang đặt vé chính thức cho tàu KTX, ITX, Saemaeul và Mugunghwa trên toàn quốc.
 - [SRT](https://etk.srail.kr/) - Tàu cao tốc chạy từ ga Suseo đến các thành phố lớn khắp Hàn Quốc.
 
 Xe buýt:
@@ -187,7 +187,7 @@ Lái xe:
 - [Cách tính tuổi ở Hàn Quốc](https://seoulstart.com/vi/guides/korean-age-system?utm_source=github&utm_medium=referral&utm_campaign=awesome-living-in-korea&utm_content=vi) - Tuổi được tính thế nào ở Hàn Quốc và điều gì đã thay đổi từ năm 2023.
 - [Lịch sử Hàn Quốc hiện đại cơ bản](https://seoulstart.com/vi/guides/modern-korean-history-101?utm_source=github&utm_medium=referral&utm_campaign=awesome-living-in-korea&utm_content=vi) - Lịch sử gần đây phía sau đất nước Hàn Quốc nơi bạn đang sống.
 - [The Korea Herald](https://www.koreaherald.com) - Nhật báo tiếng Anh lớn nhất.
-- [Korea JoongAng Daily](https://koreajoongangdaily.joins.com) - Nhật báo quốc gia lớn, mạnh về mảng xã hội và văn hóa.
+- [Korea JoongAng Daily](https://www.koreajoongangdaily.com/) - Nhật báo quốc gia lớn, mạnh về mảng xã hội và văn hóa.
 - [Yonhap News (tiếng Anh)](https://en.yna.co.kr) - Hãng thông tấn quốc gia bằng tiếng Anh.
 - [r/korea](https://www.reddit.com/r/korea/) - Cộng đồng tiếng Anh lớn nhất về Hàn Quốc.
 - [Văn hóa Hàn Quốc (Wikipedia)](https://en.wikipedia.org/wiki/Culture_of_South_Korea) - Bài tổng quan kiểu bách khoa có trích nguồn, dẫn đến các tài liệu gốc.
@@ -200,7 +200,7 @@ Lái xe:
 
 ## Thú cưng
 
-- [Cơ quan Kiểm dịch động thực vật (APQA)](https://www.qia.go.kr/english/html/Animal_livestock/02AnimalLivestock_007-8.jsp) - Quy định chính thức về nhập khẩu chó và mèo: gắn chip, tiêm phòng dại và xét nghiệm kháng thể.
+- [Cơ quan Kiểm dịch động thực vật (APQA)](https://www.apqa.go.kr/english/html/Animal_livestock/02AnimalLivestock_007-8.jsp) - Quy định chính thức về nhập khẩu chó và mèo: gắn chip, tiêm phòng dại và xét nghiệm kháng thể.
 - [Hệ thống quản lý bảo vệ động vật](https://www.animal.go.kr/) - Đăng ký chó cưng bắt buộc và báo mất hoặc tìm thấy thú cưng. Phần lớn bằng tiếng Hàn.
 - [Mang thú cưng đến Hàn Quốc](https://seoulstart.com/vi/guides/bringing-pet-to-korea?utm_source=github&utm_medium=referral&utm_campaign=awesome-living-in-korea&utm_content=vi) - Thời gian biểu và giấy tờ nhập khẩu, từng bước một.
 - [Đăng ký thú cưng ở Hàn Quốc](https://seoulstart.com/vi/guides/pet-registration-korea?utm_source=github&utm_medium=referral&utm_campaign=awesome-living-in-korea&utm_content=vi) - Thủ tục đăng ký bắt buộc theo luật đối với mọi người nuôi chó.
@@ -244,7 +244,7 @@ Các cổng dưới đây là nguồn tham khảo tổng hợp và dịch vụ d
 
 - [Government 24 (gov.kr)](https://www.gov.kr/portal/main/en) - Cổng tổng hợp cho khoảng 12.000 dịch vụ công. Nhiều giấy chứng nhận được cấp bằng tiếng Anh.
 - [Tổng công ty Trợ giúp pháp lý Hàn Quốc (KLAC)](https://www.klac.or.kr) - Tư vấn pháp lý miễn phí cho cư dân có thu nhập dưới mức quy định. Đường dây 132.
-- [Trung tâm tư vấn người tiêu dùng 1372](https://www.1372.go.kr/) - Mạng lưới của Cơ quan Người tiêu dùng Hàn Quốc về khiếu nại hoàn tiền, hợp đồng và sản phẩm. Gọi 1372. Phần lớn bằng tiếng Hàn.
+- [Trung tâm tư vấn người tiêu dùng 1372](https://www.ccn.go.kr/) - Mạng lưới của Cơ quan Người tiêu dùng Hàn Quốc về khiếu nại hoàn tiền, hợp đồng và sản phẩm. Gọi 1372. Phần lớn bằng tiếng Hàn.
 - [Quỹ Thành phố toàn cầu Busan](https://www.busan.go.kr/eng/forecenter01) - Trung tâm hỗ trợ ổn định cuộc sống đa ngôn ngữ chính của Busan và đường dây hỗ trợ cho khu vực đông nam.
 - [Danh bạ trang web Korea.net](https://www.korea.net/Resources/Website-Directory) - Danh mục chính thức được tuyển chọn về các trang của chính phủ và dịch vụ công.
 

@@ -33,7 +33,7 @@ Also available in: [한국어](README.ko.md) · [日本語](README.ja.md) · [�
 - [1345 Immigration Contact Center](https://www.immigration.go.kr/immigration_eng/1862/subview.do) - Phone counseling on visas, ARC, and residence in about 20 languages. Dial 1345 in Korea.
 - [Incheon International Airport](https://www.airport.kr/ap_en/index.do) - Official airport site: arrivals, immigration, transport into Seoul, and lost-and-found.
 - [Road Name Address Search (도로명주소)](https://www.juso.go.kr/openEngPage.do) - Official Ministry of the Interior and Safety tool that converts a Korean address to its English form and finds the postal code.
-- [Seoul Global Center](https://global.seoul.go.kr/web/main.do?lang=en) - Free multilingual settlement help and help desks in central Seoul.
+- [Seoul Global Center (My Seoul Plus)](https://global.seoul.go.kr/hmpg/main/main.do?lang=en) - Free multilingual settlement help and help desks in central Seoul.
 - [Seoulstart Directory](https://seoulstart.com/directory) - Curated, verified directories of English-speaking services: doctors, lawyers, language schools, vets, halal food, and government support centers.
 - [ARC Registration Guide](https://seoulstart.com/guides/arc-registration-guide) - The 90-day deadline, documents, and walkthrough at an immigration office.
 - [Korea Arrival Checklist](https://seoulstart.com/tools/arrival-checklist) - ARC, bank account, NHIS, utilities, and the rest of the first weeks, as a checklist.
@@ -59,7 +59,7 @@ Also available in: [한국어](README.ko.md) · [日本語](README.ja.md) · [�
 - [Internet Registry Office (인터넷등기소)](https://www.iros.go.kr/) - Supreme Court registry where you view or print a property's title record (등기사항증명서) to check ownership and mortgages before paying a deposit. Mostly Korean.
 - [MOLIT Real Transaction Price System (실거래가 공개시스템)](https://rt.molit.go.kr/) - Ministry of Land, Infrastructure and Transport records of actual sale, jeonse, and wolse prices, useful for judging whether a deposit is safe. Mostly Korean.
 - [Easy Law (찾기 쉬운 생활법령)](https://www.easylaw.go.kr) - Government plain-language explanations of lease law and tenant rights. Mostly Korean.
-- [Seoulstart Housing Hub](https://seoulstart.com/housing) - Jeonse, wolse, apartment types, lease documents, and getting the deposit back.
+- [Seoulstart Housing Hub](https://seoulstart.com/housing/guides) - Jeonse, wolse, apartment types, lease documents, and getting the deposit back.
 - [How to Avoid Deposit Scams](https://seoulstart.com/guides/how-to-avoid-deposit-scams) - Checks to run before you hand over a deposit.
 
 ## Money, Banking, Investing, and Taxes
@@ -68,7 +68,7 @@ Official sources:
 
 - [National Tax Service (NTS, English)](https://www.nts.go.kr/english/main.do) - Income-tax guides for residents and nonresidents. English helpline 1588-0560, press 7.
 - [Hometax](https://www.hometax.go.kr/) - Online tax filing and year-end settlement (연말정산). Mainly Korean.
-- [National Pension Service (NPS)](https://www.nps.or.kr/jsppage/english/scheme/scheme_04.jsp) - Pension contributions and the lump-sum refund for departing foreign workers.
+- [National Pension Service (NPS)](https://www.nps.or.kr/eng/ntnlpnsplan/frgnrlpsmrfnd/getOHAI0015M0.do) - Pension contributions and the lump-sum refund for departing foreign workers.
 - [Korea Exchange (KRX)](https://global.krx.co.kr/main/main.jsp) - Official KOSPI and KOSDAQ market operator: listings, indices, and trading rules.
 - [Financial Supervisory Service (FSS)](https://www.fss.or.kr/eng/main/main.do) - Financial consumer protection for banks, brokerages, insurers, and remittance firms. Complaint line 1332.
 
@@ -116,7 +116,7 @@ Banking and remittance (all commercial):
 
 ## Family Life
 
-- [Danuri (다누리) / Live in Korea](https://www.liveinkorea.kr/portal/USA/main/main.do) - Multicultural-family portal and the 1577-1366 helpline in 13 languages.
+- [Danuri (다누리) / Live in Korea](https://www.liveinkorea.kr/USA/index.do) - Multicultural-family portal and the 1577-1366 helpline in 13 languages.
 - [Ministry of Gender Equality and Family](https://www.mogef.go.kr/eng/pc/eng_pc_f006.do) - What the local Multicultural and Healthy Family Support Centers offer.
 - [Healthy Family Support Centers (Familynet)](https://www.familynet.or.kr/) - Neighborhood centers: Korean classes, parenting, and family counseling. Mostly Korean.
 - [Bokjiro: Child Allowance (English)](https://www.bokjiro.go.kr/nwel/html/world/en/WII00000496.html) - Official eligibility and how to apply, including foreign parents of Korean children.
@@ -131,7 +131,7 @@ Banking and remittance (all commercial):
 - [Work24 (고용24)](https://www.work24.go.kr) - Government job search, employment insurance, and training. Mainly Korean.
 - [Ministry of Employment and Labor](https://www.moel.go.kr/english/) - Labor-rights site. The 1350 hotline handles unpaid wages and contract violations.
 - [Korea Support Center for Foreign Workers](https://www.gov.kr/portal/foreigner/en/m020402) - Directory of in-person worker support centers with interpretation.
-- [Foreign Workers Help Center (1577-0071)](https://hrdwork.hrdkorea.or.kr/ENG/4/3) - Government counseling line for foreign workers and employers, with free interpretation in 17 languages. Dial 1577-0071, then pick a language.
+- [Foreign Workers Help Center (1577-0071)](https://www.hrdkorea.or.kr/ENG/4/3) - Government counseling line for foreign workers and employers, with free interpretation in 17 languages. Dial 1577-0071, then pick a language.
 - [Village Lawyers for Foreigners (1345)](https://www.immigration.go.kr/immigration_eng/1858/subview.do) - Free three-way calls connecting any foreigner, including the undocumented, to a licensed Korean attorney.
 - [Korea Family Welfare Legal Counseling Center](https://www.lawhome.or.kr/en) - Free family-law counseling, with an English session every Monday evening.
 - [Korea Workers Compensation Service (COMWEL)](https://www.comwel.or.kr/eng/index.jsp) - Official industrial-accident insurance: workplace injury claims and medical care.
@@ -146,7 +146,7 @@ Banking and remittance (all commercial):
 
 National rail:
 
-- [Korail](https://www.letskorail.com/) - Official booking site for KTX, ITX, Saemaeul, and Mugunghwa trains nationwide.
+- [Korail](https://www.korail.com/) - Official booking site for KTX, ITX, Saemaeul, and Mugunghwa trains nationwide.
 - [SRT](https://etk.srail.kr/) - High-speed rail service operating from Suseo Station to major cities across Korea.
 
 Buses:
@@ -187,7 +187,7 @@ Driving:
 - [Korean Age System](https://seoulstart.com/guides/korean-age-system) - How age works in Korea and what changed in 2023.
 - [Modern Korean History 101](https://seoulstart.com/guides/modern-korean-history-101) - The recent history behind the Korea you live in.
 - [The Korea Herald](https://www.koreaherald.com) - The largest English-language daily.
-- [Korea JoongAng Daily](https://koreajoongangdaily.joins.com) - Major national daily with a strong society and culture desk.
+- [Korea JoongAng Daily](https://www.koreajoongangdaily.com/) - Major national daily with a strong society and culture desk.
 - [Yonhap News (English)](https://en.yna.co.kr) - National news wire in English.
 - [r/korea](https://www.reddit.com/r/korea/) - The largest English-language Korea community.
 - [Culture of South Korea (Wikipedia)](https://en.wikipedia.org/wiki/Culture_of_South_Korea) - Sourced encyclopedic overview that links to primary references.
@@ -200,7 +200,7 @@ Driving:
 
 ## Pets
 
-- [Animal and Plant Quarantine Agency (APQA)](https://www.qia.go.kr/english/html/Animal_livestock/02AnimalLivestock_007-8.jsp) - Official dog and cat import rules: microchip, rabies, and titer test.
+- [Animal and Plant Quarantine Agency (APQA)](https://www.apqa.go.kr/english/html/Animal_livestock/02AnimalLivestock_007-8.jsp) - Official dog and cat import rules: microchip, rabies, and titer test.
 - [Animal Protection Management System](https://www.animal.go.kr/) - Mandatory pet-dog registration and lost-or-found reporting. Mostly Korean.
 - [Bringing a Pet to Korea](https://seoulstart.com/guides/bringing-pet-to-korea) - The import timeline and paperwork, step by step.
 - [Pet Registration in Korea](https://seoulstart.com/guides/pet-registration-korea) - The legal registration every dog owner must do.
@@ -244,7 +244,7 @@ The portals below are the meta-references and cross-cutting services. Topic-spec
 
 - [Government 24 (gov.kr)](https://www.gov.kr/portal/main/en) - Master portal for about 12,000 public services. Many certificates issue in English.
 - [Korea Legal Aid Corporation (KLAC)](https://www.klac.or.kr) - Free legal consultation for residents under an income threshold. Hotline 132.
-- [1372 Consumer Counseling Center](https://www.1372.go.kr/) - Korea Consumer Agency network for refund, contract, and product complaints. Dial 1372. Mostly Korean.
+- [1372 Consumer Counseling Center](https://www.ccn.go.kr/) - Korea Consumer Agency network for refund, contract, and product complaints. Dial 1372. Mostly Korean.
 - [Busan Global City Foundation](https://www.busan.go.kr/eng/forecenter01) - Busan's main multilingual settlement-support center and call line for the southeast region.
 - [Korea.net Website Directory](https://www.korea.net/Resources/Website-Directory) - Official curated index of government and public-service sites.
 

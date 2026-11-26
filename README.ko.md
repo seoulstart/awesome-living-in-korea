@@ -33,7 +33,7 @@
 - [1345 외국인종합안내센터](https://www.immigration.go.kr/immigration_eng/1862/subview.do) - 비자, 외국인등록증, 체류 문제를 약 20개 언어로 전화 상담해요. 국내에서 1345로 걸면 돼요.
 - [인천국제공항](https://www.airport.kr/ap_en/index.do) - 공항 공식 사이트예요. 입국 절차, 출입국 심사, 서울 가는 교통편, 유실물 안내가 있어요.
 - [도로명주소](https://www.juso.go.kr/openEngPage.do) - 행정안전부 공식 도구예요. 한국 주소를 영문 주소로 바꾸고 우편번호를 찾아줘요.
-- [서울글로벌센터](https://global.seoul.go.kr/web/main.do?lang=en) - 서울 도심에서 여러 언어로 정착 도움과 무료 상담 창구를 운영해요.
+- [서울글로벌센터 (마이서울플러스)](https://global.seoul.go.kr/hmpg/main/main.do) - 서울 도심에서 여러 언어로 정착 도움과 무료 상담 창구를 운영해요.
 - [Seoulstart 디렉토리](https://seoulstart.com/ko/directory?utm_source=github&utm_medium=referral&utm_campaign=awesome-living-in-korea&utm_content=ko) - 영어가 통하는 서비스를 직접 확인해 정리한 목록이에요. 의사, 변호사, 어학원, 동물병원, 할랄 음식, 정부 지원센터를 담았어요.
 - [외국인등록 가이드](https://seoulstart.com/ko/guides/arc-registration-guide?utm_source=github&utm_medium=referral&utm_campaign=awesome-living-in-korea&utm_content=ko) - 90일 신고 기한, 필요한 서류, 출입국 사무소에서 진행하는 순서를 설명해요.
 - [한국 도착 체크리스트](https://seoulstart.com/ko/tools/arrival-checklist?utm_source=github&utm_medium=referral&utm_campaign=awesome-living-in-korea&utm_content=ko) - 외국인등록, 은행 계좌, 건강보험, 공과금처럼 처음 몇 주 동안 할 일을 체크리스트로 정리했어요.
@@ -68,7 +68,7 @@
 
 - [국세청 (영문)](https://www.nts.go.kr/english/main.do) - 거주자와 비거주자를 위한 소득세 안내가 있어요. 영어 상담은 1588-0560에서 7번을 누르면 돼요.
 - [홈택스](https://www.hometax.go.kr/) - 온라인 세금 신고와 연말정산을 하는 곳이에요. 주로 한국어예요.
-- [국민연금공단](https://www.nps.or.kr/jsppage/english/scheme/scheme_04.jsp) - 연금 보험료와, 한국을 떠나는 외국인 근로자의 반환일시금을 안내해요.
+- [국민연금공단](https://www.nps.or.kr/eng/ntnlpnsplan/frgnrlpsmrfnd/getOHAI0015M0.do) - 연금 보험료와, 한국을 떠나는 외국인 근로자의 반환일시금을 안내해요.
 - [한국거래소 (KRX)](https://global.krx.co.kr/main/main.jsp) - 코스피와 코스닥을 운영하는 공식 기관이에요. 상장 종목, 지수, 거래 규칙을 볼 수 있어요.
 - [금융감독원](https://www.fss.or.kr/eng/main/main.do) - 은행, 증권사, 보험사, 송금업체 이용자를 보호하는 기관이에요. 민원 전화는 1332예요.
 
@@ -116,7 +116,7 @@
 
 ## 가족생활
 
-- [다누리](https://www.liveinkorea.kr/portal/USA/main/main.do) - 다문화가족 포털이에요. 13개 언어로 상담하는 1577-1366 콜센터도 운영해요.
+- [다누리](https://www.liveinkorea.kr/USA/index.do) - 다문화가족 포털이에요. 13개 언어로 상담하는 1577-1366 콜센터도 운영해요.
 - [여성가족부](https://www.mogef.go.kr/eng/pc/eng_pc_f006.do) - 지역 다문화가족지원센터와 건강가정지원센터가 어떤 도움을 주는지 안내해요.
 - [가족센터 (가족넷)](https://www.familynet.or.kr/) - 동네 가족센터예요. 한국어 수업, 육아, 가족 상담을 해요. 대부분 한국어예요.
 - [복지로: 아동수당 (영문)](https://www.bokjiro.go.kr/nwel/html/world/en/WII00000496.html) - 공식 지급 대상과 신청 방법이에요. 한국 국적 자녀를 둔 외국인 부모도 포함돼요.
@@ -131,7 +131,7 @@
 - [고용24](https://www.work24.go.kr) - 정부 일자리 검색, 고용보험, 직업훈련 사이트예요. 주로 한국어예요.
 - [고용노동부](https://www.moel.go.kr/english/) - 노동권 안내 사이트예요. 1350 상담 전화에서 임금 체불과 계약 위반을 상담해요.
 - [외국인노동자지원센터](https://www.gov.kr/portal/foreigner/en/m020402) - 통역을 지원하는 근로자 지원센터를 찾을 수 있는 목록이에요.
-- [외국인력상담센터 (1577-0071)](https://hrdwork.hrdkorea.or.kr/ENG/4/3) - 외국인 근로자와 고용주를 위한 정부 상담 전화예요. 17개 언어로 무료 통역을 해줘요. 1577-0071로 건 다음 언어를 고르면 돼요.
+- [외국인력상담센터 (1577-0071)](https://www.hrdkorea.or.kr/ENG/4/3) - 외국인 근로자와 고용주를 위한 정부 상담 전화예요. 17개 언어로 무료 통역을 해줘요. 1577-0071로 건 다음 언어를 고르면 돼요.
 - [외국인 마을변호사 (1345)](https://www.immigration.go.kr/immigration_eng/1858/subview.do) - 미등록 체류자를 포함한 모든 외국인을 한국 변호사와 3자 통화로 무료 연결해줘요.
 - [한국가정법률상담소](https://www.lawhome.or.kr/en) - 가족법 문제를 무료로 상담해요. 매주 월요일 저녁에는 영어 상담도 있어요.
 - [근로복지공단](https://www.comwel.or.kr/eng/index.jsp) - 산재보험을 운영하는 공식 기관이에요. 업무 중 부상 청구와 치료를 담당해요.
@@ -146,7 +146,7 @@
 
 전국 철도:
 
-- [코레일](https://www.letskorail.com/) - 전국 KTX, ITX, 새마을호, 무궁화호를 예매하는 공식 사이트예요.
+- [코레일](https://www.korail.com/) - 전국 KTX, ITX, 새마을호, 무궁화호를 예매하는 공식 사이트예요.
 - [SRT](https://etk.srail.kr/) - 수서역에서 전국 주요 도시로 가는 고속철도예요.
 
 버스:
@@ -187,7 +187,7 @@
 - [한국 나이 계산법](https://seoulstart.com/ko/guides/korean-age-system?utm_source=github&utm_medium=referral&utm_campaign=awesome-living-in-korea&utm_content=ko) - 한국에서 나이를 어떻게 세는지, 2023년에 무엇이 바뀌었는지 설명해요.
 - [한국 현대사 입문](https://seoulstart.com/ko/guides/modern-korean-history-101?utm_source=github&utm_medium=referral&utm_campaign=awesome-living-in-korea&utm_content=ko) - 지금 살고 있는 한국을 만든 가까운 역사를 다뤄요.
 - [코리아헤럴드](https://www.koreaherald.com) - 가장 큰 영자 일간지예요.
-- [코리아중앙데일리](https://koreajoongangdaily.joins.com) - 사회, 문화 기사가 탄탄한 주요 영자 일간지예요.
+- [코리아중앙데일리](https://www.koreajoongangdaily.com/) - 사회, 문화 기사가 탄탄한 주요 영자 일간지예요.
 - [연합뉴스 (영문)](https://en.yna.co.kr) - 국가기간뉴스통신사의 영어 뉴스예요.
 - [r/korea](https://www.reddit.com/r/korea/) - 가장 큰 영어권 한국 커뮤니티예요.
 - [한국의 문화 (영문 위키백과)](https://en.wikipedia.org/wiki/Culture_of_South_Korea) - 출처를 밝히고 원자료로 연결해 주는 백과사전식 개요예요.
@@ -200,7 +200,7 @@
 
 ## 반려동물
 
-- [농림축산검역본부](https://www.qia.go.kr/english/html/Animal_livestock/02AnimalLivestock_007-8.jsp) - 개와 고양이 입국 규정을 안내하는 공식 페이지예요. 마이크로칩, 광견병 접종, 항체가 검사를 다뤄요.
+- [농림축산검역본부](https://www.apqa.go.kr/english/html/Animal_livestock/02AnimalLivestock_007-8.jsp) - 개와 고양이 입국 규정을 안내하는 공식 페이지예요. 마이크로칩, 광견병 접종, 항체가 검사를 다뤄요.
 - [국가동물보호정보시스템](https://www.animal.go.kr/) - 의무인 반려견 등록과 유실, 습득 신고를 하는 곳이에요. 대부분 한국어예요.
 - [반려동물 한국 데려오기](https://seoulstart.com/ko/guides/bringing-pet-to-korea?utm_source=github&utm_medium=referral&utm_campaign=awesome-living-in-korea&utm_content=ko) - 입국 일정과 서류를 단계별로 정리했어요.
 - [반려동물 등록 가이드](https://seoulstart.com/ko/guides/pet-registration-korea?utm_source=github&utm_medium=referral&utm_campaign=awesome-living-in-korea&utm_content=ko) - 모든 반려견 보호자가 해야 하는 법적 등록을 설명해요.
@@ -244,7 +244,7 @@
 
 - [정부24 (gov.kr)](https://www.gov.kr/portal/main/en) - 약 12,000개 공공 서비스를 모은 대표 포털이에요. 영문으로 발급되는 증명서도 많아요.
 - [대한법률구조공단](https://www.klac.or.kr) - 소득 기준 이하 거주자에게 무료 법률 상담을 해줘요. 상담 전화는 132예요.
-- [1372 소비자상담센터](https://www.1372.go.kr/) - 한국소비자원 상담망이에요. 환불, 계약, 제품 관련 불만을 접수해요. 1372로 걸면 돼요. 대부분 한국어예요.
+- [1372 소비자상담센터](https://www.ccn.go.kr/) - 한국소비자원 상담망이에요. 환불, 계약, 제품 관련 불만을 접수해요. 1372로 걸면 돼요. 대부분 한국어예요.
 - [부산글로벌도시재단](https://www.busan.go.kr/eng/forecenter01) - 부산을 비롯한 동남권의 대표 다국어 정착 지원센터이자 상담 창구예요.
 - [코리아넷 웹사이트 디렉토리](https://www.korea.net/Resources/Website-Directory) - 정부와 공공 서비스 사이트를 모은 공식 목록이에요.
 
