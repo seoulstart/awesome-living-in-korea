@@ -16,12 +16,12 @@ jobs:
     if: github.event_name == 'push' || github.event_name == 'pull_request'
     runs-on: ubuntu-latest
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v7
         with:
           fetch-depth: 0
-      - uses: actions/setup-node@v4
+      - uses: actions/setup-node@v7
         with:
-          node-version: 20
+          node-version: 24
       - run: npx --yes awesome-lint
 
   link-check:
@@ -31,7 +31,7 @@ jobs:
       contents: read
       issues: write
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v7
 
       - name: Check links
         id: lychee
@@ -59,7 +59,6 @@ jobs:
           fail: false
 
       - name: Find existing link-check issue
-        if: steps.lychee.outputs.exit_code != 0
         id: find-issue
         env:
           GH_TOKEN: ${{ github.token }}
@@ -70,9 +69,17 @@ jobs:
 
       - name: Open or update issue
         if: steps.lychee.outputs.exit_code != 0
-        uses: peter-evans/create-issue-from-file@v5
+        uses: peter-evans/create-issue-from-file@v6
         with:
           title: Link checker report
           content-filepath: ./lychee/out.md
           issue-number: ${{ steps.find-issue.outputs.number }}
           labels: report, automated issue
+
+      - name: Close the issue once every link passes
+        if: steps.lychee.outputs.exit_code == 0 && steps.find-issue.outputs.number != ''
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          gh issue close "${{ steps.find-issue.outputs.number }}" --repo "$GITHUB_REPOSITORY" \
+            --comment "The latest scheduled link check found no errors."
