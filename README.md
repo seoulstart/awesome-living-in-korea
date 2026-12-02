@@ -263,6 +263,7 @@ For Seoulstart's full guide library, use the English site or the Korean, Vietnam
 - [Korea Customs Service](https://www.customs.go.kr/english/main.do) - Rules for shipping household goods out of Korea.
 - [Korea Post](https://www.koreapost.go.kr/eng/index.do) - Official postal service: international shipping and parcel tracking.
 - [Leaving Korea Guide](https://seoulstart.com/guides/leaving-korea-guide) - The order of operations: refunds, account closures, and ARC return.
+- [Calling Korean banks and agencies from abroad](https://internationalcall.co/call/from-abroad/south-korea) - The numbers the National Pension Service, NHIS, the National Tax Service, Korean banks and card companies publish for callers outside Korea, each linked to its official source page. Calls from the page are paid.
 
 **Related Seoulstart lists:**
 
