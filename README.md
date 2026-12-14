@@ -45,6 +45,7 @@ Also available in: [한국어](README.ko.md) · [日本語](README.ja.md) · [�
 - [HiKorea Visa Navigator](https://www.hikorea.go.kr/cvfact/cvfact1.pt) - Official browser of all 30-plus visa categories.
 - [K-ETA](https://www.k-eta.go.kr/) - Official electronic travel authorization for visa-waiver nationals. Many scam copycats exist; this is the real one.
 - [Ministry of Foreign Affairs](https://www.mofa.go.kr/eng/index.do) - Embassy and consular visa instructions for applying from outside Korea.
+- [VisaPhotos](https://visaphotos.fly.dev/) - Free checker for visa and passport photo compliance in 110+ countries. Checks size, background color, and file format before you submit. Useful for Korean visa and ARC applications, which have strict photo specs.
 - [Permanent Residency (Easy Law)](https://m.easylaw.go.kr/MOM/SubCsmOvRetrieve.laf?ccfNo=1&cciNo=1&cnpClsNo=1&csmSeq=2805&langCd=700101) - Government plain-language explainer of F-5 status, eligibility, and how permanent residency (영주권) can be lost.
 - [Seoulstart Visa Hub](https://seoulstart.com/visa) - Plain-language guides to every visa type, point systems, and conversions.
 - [E-7 Specialized Activities Visa](https://seoulstart.com/guides/e-7-m-visa-guide) - Occupation codes, salary floor, and employer requirements.
