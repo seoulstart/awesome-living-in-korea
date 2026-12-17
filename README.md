@@ -178,6 +178,7 @@ Driving:
 - [How To Study Korean](https://www.howtostudykorean.com) - Free, deep grammar-focused lessons.
 - [GO! Billy Korean](https://www.youtube.com/@GoBillyKorean) - Free full video curriculum from alphabet to conversation.
 - [Naver Dictionary](https://dict.naver.com) - The Korean-English dictionary residents use daily.
+- [Korean Romanize](https://korean-romanize.pages.dev/home) - Free converter from Hangul to Revised Romanization, the official system used on road signs and passports, for writing a Korean address or name in Latin letters. Also offered as an HTTP API.
 
 ## Culture and Society
 
