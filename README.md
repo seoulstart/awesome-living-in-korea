@@ -231,6 +231,7 @@ Everyday apps (all commercial):
 - [Karrot (당근마켓)](https://www.daangn.com/) - Hyperlocal secondhand marketplace and neighborhood board.
 - [Kakao T](https://www.kakaocorp.com/page/service/service/KakaoT?lang=en) - Taxi-hailing without speaking Korean.
 - [Toss](https://toss.im/en) - Fintech app for transfers and payments, with an English interface.
+- [Mint](https://suhopark-icloud.github.io/mint-privacy-policy/app.html#english) - Free iPhone ledger for couples and families who track shared expenses in Korean won, in English and Korean. Requires iOS 26.2 or later.
 - [T-money](https://www.t-money.co.kr) - Rechargeable card for buses, subways, and taxis nationwide.
 
 Helplines:
