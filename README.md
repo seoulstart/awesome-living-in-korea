@@ -136,6 +136,7 @@ Banking and remittance (all commercial):
 - [Korea Family Welfare Legal Counseling Center](https://www.lawhome.or.kr/en) - Free family-law counseling, with an English session every Monday evening.
 - [Korea Workers Compensation Service (COMWEL)](https://www.comwel.or.kr/eng/index.jsp) - Official industrial-accident insurance: workplace injury claims and medical care.
 - [E-9 Worker Rights](https://seoulstart.com/guides/e9-worker-rights) - Contracts, workplace changes, and what the law protects.
+- [Korea Signal Tools](https://korea-signal-tools.pages.dev/workers/) - Free, no-login estimators for foreign workers in Korea: 2027 minimum wage and net pay, exit money, E-7-4 visa points, E-9 stay D-day, and National Pension refund range, in English, Indonesian, and Vietnamese. Estimates only, not official government or legal advice; confirm visa, stay, and pay rules with 1345 (immigration) or 1350 (labor).
 - [Hagwon Contract Red Flags](https://seoulstart.com/guides/hagwon-contract-red-flags) - Clauses to check before signing a teaching contract.
 - [Seoulstart Korea Jobs Board](https://seoulstart.com/jobs) - Live aggregator of Korea-based jobs hiring English speakers, refreshed daily.
 - [JobKorea](https://www.jobkorea.co.kr) - Largest job portal, with a foreign-recruitment service. Commercial.
